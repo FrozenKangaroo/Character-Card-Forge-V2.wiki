@@ -2,6 +2,12 @@
 
 Choose field structure and generation depth without mixing templates with character content.
 
+## Screenshot
+
+![Structured Builder showing configurable character ingredients and lock controls](images/user-manual/structured-builder.png)
+
+*Structured creation modes let you configure and lock ingredients before generation.*
+
 ## Steps
 
 1. Choose a template when creating the project; confirm it before the project is created.

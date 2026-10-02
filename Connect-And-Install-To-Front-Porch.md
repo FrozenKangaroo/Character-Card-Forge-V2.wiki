@@ -2,6 +2,12 @@
 
 Use supported APIs and portable formats without direct database writes.
 
+## Screenshot
+
+![Direct Front Porch Install screen with connection and active-character status](images/user-manual/export-front-porch.png)
+
+*Front Porch integration uses explicit supported-API connection, validation and install actions.*
+
 ## Steps
 
 1. Open Export or Install and configure the Front Porch address for the current session.

@@ -2,6 +2,12 @@
 
 Create complete cards without an AI provider or use a step-by-step manual flow.
 
+## Screenshot
+
+![Character Workspace showing the primary editing tabs and populated character fields](images/user-manual/workspace-overview.png)
+
+*The Workspace keeps canonical character fields and task-specific tools in one project view.*
+
 ## Steps
 
 1. Choose New Project, then select Blank Workspace for direct editing or Manual Guided for a stepped workflow.

@@ -2,6 +2,12 @@
 
 Compose creative intent separately from provider execution settings.
 
+## Screenshot
+
+![Image Studio with prompt controls, reference inputs and managed results](images/user-manual/image-inputs.png)
+
+*Image Studio keeps creative intent, provider execution settings, source images and accepted results distinct.*
+
 ## Steps
 
 1. Open Image Studio and choose the active project and character.

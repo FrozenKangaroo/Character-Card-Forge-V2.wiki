@@ -2,6 +2,12 @@
 
 Build a cast from new members, Library copies or both.
 
+## Screenshot
+
+![Multi-Character Workspace showing a roster and combined workflow draft](images/user-manual/multi-character-workspace.png)
+
+*Multi-character projects separate the persistent roster from the active cast and combined output.*
+
 ## Steps
 
 1. Choose New Multi-Character / Group Project from the supported creation surface.

@@ -2,6 +2,12 @@
 
 Run deterministic checks, inspect token size and repair structural problems before export.
 
+## Screenshot
+
+![Card Inspector showing token estimates, health checks and card metadata](images/user-manual/card-inspector.png)
+
+*Card Inspector provides deterministic health, token and interchange information before AI review or export.*
+
 ## Steps
 
 1. Open Card Inspector from the saved character project.

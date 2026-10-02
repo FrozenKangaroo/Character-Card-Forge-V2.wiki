@@ -2,6 +2,12 @@
 
 Use immutable checkpoints to inspect, restore, fork or selectively recover earlier character values.
 
+## Screenshot
+
+![Revision History comparison showing selectable revisions and field-level differences](images/user-manual/revision-history.png)
+
+*Revision History compares saved states and supports selective, non-destructive recovery.*
+
 ## Steps
 
 1. Open Revision History and select two meaningful checkpoints to compare.

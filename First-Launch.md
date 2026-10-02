@@ -2,6 +2,12 @@
 
 Start manually or configure optional AI providers.
 
+## Screenshot
+
+![Character Card Forge Home screen with the main navigation and recent projects](images/user-manual/home.png)
+
+*The Home screen keeps creation, Library, Help Center and support tools within the main navigation.*
+
 ## Steps
 
 1. Choose New Project to see every supported starting path.

@@ -14,7 +14,9 @@ Task-oriented guidance generated from the same validated catalog shipped in the 
 
 - [Manual editing and Manual Guided](Manual-Editing-And-Manual-Guided) — Create complete cards without an AI provider or use a step-by-step manual flow.
 - [Use Character Builder](Use-Character-Builder) — Assemble appearance, personality and scene direction from editable structured choices.
-- [Idea Generator and Idea Notebook](Idea-Generator-And-Idea-Notebook) — Generate several concepts, keep useful ideas and deliberately choose what becomes a project.
+- [Idea Generator and Idea Library](Idea-Generator-And-Idea-Library) — Generate, review, extend and organise concepts before deliberately choosing what becomes a project.
+- [Use reusable Idea Sources and Direction Presets](Use-Reusable-Idea-Sources-And-Direction-Presets) — Keep reusable generation rules separate from the specific Ideas they produce.
+- [Review and extend generated Ideas](Review-And-Extend-Generated-Ideas) — Curate one working batch, remove weak concepts and request more without losing repeat-prevention memory.
 - [Develop a character with Character Collaborator](Develop-A-Character-With-Character-Collaborator) — Brainstorm conversationally, manage evidence and create a reviewed Blueprint handoff.
 - [Templates and generation modes](Templates-And-Generation-Modes) — Choose field structure and generation depth without mixing templates with character content.
 
@@ -57,6 +59,7 @@ Task-oriented guidance generated from the same validated catalog shipped in the 
 - [Export a character](Export-A-Character) — Preview the target format and artwork before writing a card.
 - [Export profiles and target previews](Export-Profiles-And-Target-Previews) — Inspect how each target maps, transforms, preserves or omits project data.
 - [Export and import project packages](Export-And-Import-Project-Packages) — Move complete Character Card Forge projects with their managed assets and private authoring data.
+- [Portable JSON format examples](Portable-Json-Format-Examples) — Recognise the supported authoring JSON formats and start from minimal valid examples.
 - [Add PDF and URL reference sources](Add-Pdf-And-Url-Reference-Sources) — Preview bounded local extraction or HTTPS downloads before they enter AI context.
 
 ## [Front Porch](Front-Porch)
@@ -70,6 +73,7 @@ Task-oriented guidance generated from the same validated catalog shipped in the 
 ## [Settings & Advanced](Settings-Advanced)
 
 - [Primary, Fast, Deep Review and Fallback Text routes](Primary-Fast-Deep-Review-And-Fallback-Text-Routes) — Assign task-specific Text profiles while retaining one clear default.
+- [Stream AI responses safely](Stream-Ai-Responses-Safely) — Receive supported AI responses progressively while keeping provisional content separate from validated results.
 - [Configure Vision and Image profiles](Configure-Vision-And-Image-Profiles) — Keep image analysis and artwork generation independent from Text generation.
 - [Manage storage and application updates](Manage-Storage-And-Application-Updates) — Choose Library storage deliberately and keep update installation explicit.
 - [Diagnostics and expert functions](Diagnostics-And-Expert-Functions) — Use technical views for evidence and repair without bypassing normal validation boundaries.

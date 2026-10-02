@@ -2,6 +2,12 @@
 
 Attach explicit image inputs only to operations the selected profile can perform.
 
+## Screenshot
+
+![Image Studio Inputs tab with image-to-image, reference and inpainting controls](images/user-manual/image-inputs.png)
+
+*Reference, image-to-image and inpainting inputs remain explicit and operation-specific.*
+
 ## Steps
 
 1. Choose Image-to-Image, Reference or Inpainting as the explicit operation.

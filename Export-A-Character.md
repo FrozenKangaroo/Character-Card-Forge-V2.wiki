@@ -2,6 +2,12 @@
 
 Preview the target format and artwork before writing a card.
 
+## Screenshot
+
+![Export and Front Porch window showing the Direct Front Porch Install workflow](images/user-manual/export-front-porch.png)
+
+*Export and installation actions show their target, validation state and result instead of writing silently.*
+
 ## Steps
 
 1. Open Export or Install from a saved Workspace project.

@@ -2,6 +2,12 @@
 
 Preview supported card or project files before copying, merging or replacing.
 
+## Screenshot
+
+![Character import preview with portrait, detected format, validation and import choices](images/user-manual/import-preview.png)
+
+*Import preview identifies the format, validates the card and presents explicit import choices before writing a project.*
+
 ## Steps
 
 1. Choose New Project, select Import Card or Project and confirm.

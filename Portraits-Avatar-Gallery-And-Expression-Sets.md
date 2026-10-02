@@ -2,6 +2,12 @@
 
 Manage a canonical portrait, alternate looks and reviewable expression batches.
 
+## Screenshot
+
+![Avatar Gallery and Expression Set workflow with labelled generated images](images/user-manual/avatar-expression-gallery.png)
+
+*Accepted alternate looks and exact expression labels share the managed Avatar Gallery.*
+
 ## Steps
 
 1. Accept or import images into the managed Avatar Gallery.

@@ -2,6 +2,12 @@
 
 Treat ratings as advisory and approve proposed field changes individually.
 
+## Screenshot
+
+![AI Review window showing the score, rubric and review report controls](images/user-manual/ai-review.png)
+
+*AI Review is advisory and keeps the complete report and proposed changes visible before application.*
+
 ## Steps
 
 1. Save the current character, then explicitly run AI Review.

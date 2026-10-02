@@ -2,6 +2,12 @@
 
 Author triggerable context and explicit character links without creating a second source of truth.
 
+## Screenshot
+
+![Lorebook Manager with named entries, trigger keys, lore content and Trigger Preview](images/user-manual/lorebook-manager.png)
+
+*Named lore entries combine editable content with explicit activation keys and trigger testing.*
+
 ## Steps
 
 1. Open Lorebook Manager and choose Project or Character scope.

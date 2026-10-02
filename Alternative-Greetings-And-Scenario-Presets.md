@@ -2,6 +2,12 @@
 
 Manage alternate openings and reusable setups without duplicating the full character.
 
+## Screenshot
+
+![Character Workspace with the Scenario Presets and Alternative Greetings tools](images/user-manual/scenarios-and-greetings.png)
+
+*Scenario Presets and Alternative Greetings provide reviewable alternate openings without replacing the canonical card silently.*
+
 ## Steps
 
 1. Open the Alternative Greetings manager to add, edit, categorize, weight or favourite openings.

@@ -20,8 +20,8 @@ Move complete Character Card Forge projects with their managed assets and privat
 ## Related pages
 
 - [Export profiles and target previews](Export-Profiles-And-Target-Previews)
+- [Portable JSON format examples](Portable-Json-Format-Examples)
 - [Back up and recover work](Back-Up-And-Recover-Work)
-- [Import an existing character](Import-An-Existing-Character)
 
 ---
 

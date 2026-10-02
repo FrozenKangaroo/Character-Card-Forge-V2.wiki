@@ -2,6 +2,12 @@
 
 Compare local and remote state before using supported authenticated APIs.
 
+## Screenshot
+
+![Front Porch install and synchronization screen showing connection and card readiness](images/user-manual/export-front-porch.png)
+
+*Connection, card readiness and supported install or synchronization actions remain visible to the author.*
+
 ## Steps
 
 1. Run Connection Diagnostics and authenticate for the current session.

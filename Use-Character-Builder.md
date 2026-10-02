@@ -2,6 +2,12 @@
 
 Assemble appearance, personality and scene direction from editable structured choices.
 
+## Screenshot
+
+![Character Builder with editable Foundation fields and AI-assisted actions](images/user-manual/character-builder.png)
+
+*Character Builder supports manual answers, AI suggestions and reviewable application to the character.*
+
 ## Steps
 
 1. Open the Builder from a character project and choose the section you want to develop.

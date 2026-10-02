@@ -2,6 +2,12 @@
 
 Search, filter, group and resize the Character Library.
 
+## Screenshot
+
+![Character Library with search, filters, scalable card grid and project details](images/user-manual/character-library.png)
+
+*The Library combines indexed search, workflow filters, privacy presentation and scalable cards.*
+
 ## Steps
 
 1. Open Character Library and search across projects, characters, card text and metadata.

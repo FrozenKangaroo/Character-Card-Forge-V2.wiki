@@ -2,6 +2,12 @@
 
 Brainstorm conversationally, manage evidence and create a reviewed Blueprint handoff.
 
+## Screenshot
+
+![Character Collaborator conversation with source controls and generation actions](images/user-manual/character-collaborator.png)
+
+*Character Collaborator keeps the target, reference sources and generated handoff explicit.*
+
 ## Steps
 
 1. Start Character Collaborator from New Project or send one explicit existing character for refinement.
@@ -20,7 +26,7 @@ Brainstorm conversationally, manage evidence and create a reviewed Blueprint han
 
 ## Related pages
 
-- [Idea Generator and Idea Notebook](Idea-Generator-And-Idea-Notebook)
+- [Idea Generator and Idea Library](Idea-Generator-And-Idea-Library)
 - [Add PDF and URL reference sources](Add-Pdf-And-Url-Reference-Sources)
 - [Lorebooks and Relationships](Lorebooks-And-Relationships)
 

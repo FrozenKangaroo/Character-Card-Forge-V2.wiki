@@ -12,7 +12,9 @@
 
 - [Manual editing and Manual Guided](Manual-Editing-And-Manual-Guided)
 - [Use Character Builder](Use-Character-Builder)
-- [Idea Generator and Idea Notebook](Idea-Generator-And-Idea-Notebook)
+- [Idea Generator and Idea Library](Idea-Generator-And-Idea-Library)
+- [Use reusable Idea Sources and Direction Presets](Use-Reusable-Idea-Sources-And-Direction-Presets)
+- [Review and extend generated Ideas](Review-And-Extend-Generated-Ideas)
 - [Develop a character with Character Collaborator](Develop-A-Character-With-Character-Collaborator)
 - [Templates and generation modes](Templates-And-Generation-Modes)
 
@@ -55,6 +57,7 @@
 - [Export a character](Export-A-Character)
 - [Export profiles and target previews](Export-Profiles-And-Target-Previews)
 - [Export and import project packages](Export-And-Import-Project-Packages)
+- [Portable JSON format examples](Portable-Json-Format-Examples)
 - [Add PDF and URL reference sources](Add-Pdf-And-Url-Reference-Sources)
 
 **[Front Porch](Front-Porch)**
@@ -68,6 +71,7 @@
 **[Settings & Advanced](Settings-Advanced)**
 
 - [Primary, Fast, Deep Review and Fallback Text routes](Primary-Fast-Deep-Review-And-Fallback-Text-Routes)
+- [Stream AI responses safely](Stream-Ai-Responses-Safely)
 - [Configure Vision and Image profiles](Configure-Vision-And-Image-Profiles)
 - [Manage storage and application updates](Manage-Storage-And-Application-Updates)
 - [Diagnostics and expert functions](Diagnostics-And-Expert-Functions)

@@ -20,8 +20,8 @@ Assign task-specific Text profiles while retaining one clear default.
 ## Related pages
 
 - [Set up AI providers](Set-Up-Ai-Providers)
+- [Stream AI responses safely](Stream-Ai-Responses-Safely)
 - [Run AI Review safely](Run-Ai-Review-Safely)
-- [Troubleshoot a problem](Troubleshoot-A-Problem)
 
 ---
 

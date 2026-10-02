@@ -2,9 +2,15 @@
 
 Choose a creation route, review the draft and export deliberately.
 
+## Screenshot
+
+![New Project chooser with creation routes, template selection and Create Project button](images/user-manual/new-project.png)
+
+*Choose a creation route and template, then confirm with Create Project.*
+
 ## Steps
 
-1. Choose New Project and select Blank Workspace, Manual Guided, Idea Generator, Character Collaborator, Idea Notebook or Template Start.
+1. Choose New Project and select Blank Workspace, Manual Guided, Idea Generator, Character Collaborator, Idea Library or Template Start.
 2. Select the starting template and confirm Create Project.
 3. For AI routes, review proposed content before accepting it into the editable Workspace.
 4. Check Description, Personality, Scenario and First Message, then save the project.
@@ -13,6 +19,7 @@ Choose a creation route, review the draft and export deliberately.
 ## Good to know
 
 - Filling in Generation Concept alone does not create the finished character fields. Run Generate Character and review the result first.
+- A new one-character draft stays out of Character Library while it is empty. Opening Idea Generator, Character Collaborator or another Workspace tool does not save it by itself.
 
 ## Open in Character Card Forge
 

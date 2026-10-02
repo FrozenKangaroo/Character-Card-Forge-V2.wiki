@@ -7,8 +7,9 @@ Recognise the supported authoring JSON formats and start from minimal valid exam
 1. Choose the format that matches the job: .ccfchar for one authoring source, .ccfideasource.json for reusable generator instructions, .ccfideas.json for generated Idea outputs, or Series JSON for a reusable local continuity definition.
 2. Keep the documented format identity, version field and required stable IDs exactly as shown.
 3. Omit optional properties you do not know instead of inventing filler; preserve {{user}} and {{char}} placeholders literally.
-4. Use the matching in-app Load or Import action so CCF validates and previews the document before applying it.
-5. Prefer CCF's Export action when editing an existing record because exports preserve supported future fields and provenance.
+4. Use the format's matching in-app action: Workspace's Character menu for .ccfchar, Idea Generator or Idea Library for Idea Sources and Idea Packs, and Series Manager for Series JSON.
+5. CCF validates every imported document. Review the import preview when that workflow provides one; Series Manager validates and saves a valid Series import directly.
+6. Prefer CCF's Export action when editing an existing record because exports preserve supported future fields and provenance.
 
 ## Good to know
 
@@ -100,10 +101,6 @@ A reusable continuity definition stored separately from projects that reference 
 }
 ```
 
-
-## Open in Character Card Forge
-
-- **Open Import Start…**
 
 ## Related pages
 
